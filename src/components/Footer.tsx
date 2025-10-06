@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 export default function Footer() {
   return (
-    <footer className="bg-white text-black p-4">
+    <footer className="border-t-2 text-white flex justify-center items-center border-blue-300 fixed w-full bottom-0 text-black p-4">
       <ul className="flex gap-4">
         <li>
           <Link href="/">Home</Link>

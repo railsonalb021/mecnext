@@ -26,13 +26,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <Navbar />
       <body
+        style={{
+          backgroundImage: "url('/2.jpg')",
+          backgroundRepeat: "no-repeat",
+          backgroundSize: "cover", 
+          backgroundPosition: "center",   
+          backgroundAttachment: "fixed", 
+        }}
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Navbar />
         {children}
+        <Footer />
       </body>
-      <Footer />
     </html>
   )
 }
